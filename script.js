@@ -85,6 +85,13 @@ function updateSheet(idx, q) {
 }
 
 function setupSheet() {
+  // the tracker belongs to the story: it slides away once the order has been delivered
+  const sheet = document.querySelector(".sheet");
+  const story = document.getElementById("story");
+  new IntersectionObserver(([en]) => {
+    sheet.classList.toggle("is-away", !en.isIntersecting && en.boundingClientRect.top < 0);
+    if (pushes) pushes.classList.toggle("is-away", !en.isIntersecting);
+  }).observe(story);
   const toggle = document.querySelector(".sheet-toggle");
   const more = document.getElementById("sheet-more");
   toggle.addEventListener("click", () => {

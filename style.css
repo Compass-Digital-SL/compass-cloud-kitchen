@@ -50,6 +50,8 @@ main, .foot { position: relative; z-index: 2; }
 .push { display: grid; grid-template-columns: 38px 1fr; gap: 2px 10px; padding: 12px 14px; border-radius: 20px; background: rgba(28, 12, 96, .62); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(16px) saturate(1.4); -webkit-backdrop-filter: blur(16px) saturate(1.4); box-shadow: 0 14px 40px rgba(5, 0, 30, .45); transform-origin: top center; animation: push-in .5s cubic-bezier(.2, .9, .3, 1.2) both; }
 .push:not(:first-child) { opacity: .7; transform: scale(.96); }
 .push:nth-child(3) { opacity: .45; transform: scale(.92); }
+.pushes { transition: opacity .4s; }
+.pushes.is-away { opacity: 0; }
 .push-icon { grid-row: span 2; width: 38px; height: 38px; border-radius: 10px; background: var(--purple); display: grid; place-items: center; color: var(--cyan); }
 .push-icon svg { width: 24px; height: 24px; }
 .push-meta { font-size: 12px; color: var(--mist); display: flex; justify-content: space-between; }
@@ -89,7 +91,8 @@ main, .foot { position: relative; z-index: 2; }
 /* static mode: no WebGL, reduced motion or no JS */
 html.static .chapter, html.no-js .chapter { height: auto; }
 html.static .chapter-pin, html.no-js .chapter-pin { position: relative; height: auto; overflow: visible; padding: 0 0 56px; }
-html.static .portal, html.no-js .portal { position: relative; clip-path: none; aspect-ratio: 16 / 9; max-height: 80vh; }
+html.static .portal, html.no-js .portal { position: relative; clip-path: none; width: 100%; height: min(78vh, 60vw); }
+html.static .portal img, html.no-js .portal img { height: 100%; object-fit: cover; }
 html.static .portal img, html.no-js .portal img { transform: none; }
 html.static .card, html.no-js .card { position: relative; left: auto; bottom: auto; opacity: 1; transform: none; margin: -60px auto 0 clamp(16px, 5vw, 72px); }
 html.static .hero .chapter-pin, html.no-js .hero .chapter-pin { min-height: 100svh; }
@@ -168,6 +171,8 @@ html.no-js .phone { height: auto; }
 
 /* order tracker sheet (nav) */
 .sheet { position: fixed; right: clamp(12px, 2.5vw, 32px); bottom: clamp(12px, 2.5vw, 28px); z-index: 28; width: 330px; padding: 14px 16px 12px; border-radius: 24px; background: rgba(91, 46, 255, .92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 18px 50px rgba(5,0,30,.5); border: 1px solid rgba(255,255,255,.18); }
+.sheet { transition: transform .45s cubic-bezier(.3, .8, .2, 1), visibility .45s; }
+.sheet.is-away { transform: translateY(calc(100% + 40px)); visibility: hidden; }
 .sheet-handle { display: none; }
 .sheet-head { display: flex; align-items: center; gap: 10px; font-weight: 600; }
 .sheet-status { flex: 1; }
