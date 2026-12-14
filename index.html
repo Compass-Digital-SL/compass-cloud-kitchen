@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GHOSTLADLE | Cloud Kitchen Concept by Compass Digital</title>
+  <meta name="description" content="Follow one sample late-night order through a delivery-only kitchen in 3D, from the tap to the knock, then build your own order request on a phone.">
+  <link rel="canonical" href="https://compass-cloud-kitchen.vercel.app/">
+  <meta name="theme-color" content="#160854">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GHOSTLADLE | Cloud Kitchen Concept by Compass Digital">
+  <meta property="og:description" content="One sample late-night order through a delivery-only kitchen, told in 3D over a night city.">
+  <meta property="og:url" content="https://compass-cloud-kitchen.vercel.app/">
+  <meta property="og:image" content="https://compass-cloud-kitchen.vercel.app/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/rubik-mono-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.replace('no-js','js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "GHOSTLADLE",
+        "url": "https://compass-cloud-kitchen.vercel.app/",
+        "description": "A concept website for a fictional delivery-only cloud kitchen, made by Compass Digital as a showcase. Dishes, times and the order story are samples."
+      },
+      {
+        "@type": "Organization",
+        "name": "Compass Digital",
+        "email": "info@compassdigital.space",
+        "telephone": "+94 76 365 1998",
+        "address": { "@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#order">Skip to the order form</a>
+
+  <header class="top">
+    <a class="brand" href="#top" aria-label="GHOSTLADLE, back to the top">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4c-7 0-12 5-12 12v18l4-3 4 3 4-3 4 3 4-3 4 3V16c0-7-5-12-12-12z" fill="currentColor"/><circle cx="15.5" cy="17" r="2.6" fill="#160854"/><circle cx="24.5" cy="17" r="2.6" fill="#160854"/><path d="M14 24h12" stroke="#160854" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>GHOSTLADLE</span>
+    </a>
+    <p class="concept-tag">Concept site by Compass Digital</p>
+  </header>
+
+  <canvas id="city" aria-hidden="true"></canvas>
+  <div class="night-sky" aria-hidden="true"></div>
+
+  <!-- lock-screen notifications: decorative copy of the chapter headings -->
+  <div class="pushes" aria-hidden="true"></div>
+
+  <main id="top">
+    <div id="story">
+      <section class="chapter hero" data-stop="0" id="start" aria-labelledby="hero-title">
+        <div class="chapter-pin">
+          <figure class="portal hero-photo">
+            <img src="https://images.unsplash.com/photo-1617347454431-f49d7ff5c3b1?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" width="1600" height="1000" alt="A delivery rider on a red scooter moving through a city street at night, lights streaking behind" fetchpriority="high">
+          </figure>
+          <div class="hero-copy">
+            <p class="eyebrow">Delivery-only cloud kitchen</p>
+            <h1 id="hero-title">GHOSTLADLE</h1>
+            <p class="lede">The kitchen you never see. The food that finds your door.</p>
+            <div class="hero-actions">
+              <a class="btn btn-cyan" href="#placed">Follow tonight's order</a>
+              <a class="btn btn-ghost" href="#order">Start an order request</a>
+            </div>
+            <p class="small-note">A sample order, told one notification at a time. Scroll to follow it.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" data-stop="1" id="placed" aria-labelledby="t-placed">
+        <div class="chapter-pin">
+          <figure class="portal">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1760888549280-4aef010720bd?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" width="1600" height="1000" alt="A hand holding a phone open on a food ordering app">
+          </figure>
+          <article class="card">
+            <p class="stamp"><span>21:47</span> Order placed</p>
+            <h2 id="t-placed">You tap order.</h2>
+            <p>No dining room, no front counter, no queue. A kitchen like this is built for one thing: the bag that reaches your door. Here is one sample order, followed through the night.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter" data-stop="2" id="cooking" aria-labelledby="t-cooking">
+        <div class="chapter-pin">
+          <figure class="portal">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1771360963016-1408c2de12c4?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" width="1600" height="1000" alt="A chef working at the line of a busy commercial kitchen">
+          </figure>
+          <article class="card">
+            <p class="stamp"><span>21:49</span> Cooking</p>
+            <h2 id="t-cooking">The ticket hits the line.</h2>
+            <p>The order prints in a kitchen that only cooks for delivery. Every station is set up for boxes instead of plates, so food goes from the pan into its container.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter" data-stop="3" id="packed" aria-labelledby="t-packed">
+        <div class="chapter-pin">
+          <figure class="portal">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/flagged/photo-1586079842246-dbf6d5773d14?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" width="1600" height="1000" alt="Hands placing a food container into a brown paper takeaway bag">
+          </figure>
+          <article class="card">
+            <p class="stamp"><span>21:58</span> Packed</p>
+            <h2 id="t-packed">Sealed and on the shelf.</h2>
+            <p>The bag is closed, labelled with your name and set on the pickup shelf by the hatch. The rider collects it from outside and the kitchen keeps cooking.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter long" data-stop="4" id="on-the-way" aria-labelledby="t-way">
+        <div class="chapter-pin">
+          <figure class="portal">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1617347454431-f49d7ff5c3b1?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" width="1600" height="1000" alt="A delivery rider on a red scooter crossing a city at night">
+          </figure>
+          <article class="card">
+            <p class="stamp"><span>22:03</span> On the way</p>
+            <h2 id="t-way">A light crossing the city.</h2>
+            <p>The rider follows the route while you watch the dot move on your screen. The box rides upright in the carrier, one street at a time.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter" data-stop="5" id="delivered" aria-labelledby="t-delivered">
+        <div class="chapter-pin">
+          <figure class="portal">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1752070182361-9fa562ed7f97?w=1600&amp;h=1000&amp;q=70&amp;auto=format&amp;fit=crop" width="1600" height="1000" alt="A smiling woman receiving a food delivery at her front door">
+          </figure>
+          <article class="card">
+            <p class="stamp"><span>22:19</span> Delivered</p>
+            <h2 id="t-delivered">A knock at the door.</h2>
+            <p>The same box that left the line, handed over warm. That is the whole job of a cloud kitchen.</p>
+            <p class="sample-line">Sample order. The times tell one story; they are not a delivery promise.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="tower-section" id="menu" aria-labelledby="t-menu">
+      <div class="tower-copy">
+        <p class="eyebrow">Sample menu</p>
+        <h2 id="t-menu">The box tower.</h2>
+        <p>Six sample dishes, stacked the way they leave the hatch. Drag to turn the tower and tap a box to look inside.</p>
+        <p class="small-note">Dishes are examples for this concept, shown with stock photos. No prices.</p>
+      </div>
+      <div class="tower" data-tower>
+        <div class="stack">
+          <button class="box" style="--i:0" data-full="https://images.unsplash.com/photo-1652862729869-2f4e80c1849d?w=1400&amp;q=75&amp;auto=format&amp;fit=crop" data-alt="Noodles in an open kraft takeaway box" data-name="Noodle box" data-credit="Ambitious Studio | Rick Barrett on Unsplash" aria-label="Open photo: Noodle box">
+            <span class="face front"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1652862729869-2f4e80c1849d?w=600&amp;h=400&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="400" alt="Noodles in an open kraft takeaway box"></span>
+            <span class="face back"></span><span class="face left"><b>Noodle box</b></span><span class="face right"><b>01</b></span><span class="face lid"></span>
+          </button>
+          <button class="box" style="--i:1" data-full="https://images.unsplash.com/photo-1742281095650-dd3c50c08772?w=1400&amp;q=75&amp;auto=format&amp;fit=crop" data-alt="Rice with several curries served on a banana leaf" data-name="Rice and curry on a leaf" data-credit="Zoshua Colah on Unsplash" aria-label="Open photo: Rice and curry on a leaf">
+            <span class="face front"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1742281095650-dd3c50c08772?w=600&amp;h=400&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="400" alt="Rice with several curries served on a banana leaf"></span>
+            <span class="face back"></span><span class="face left"><b>Rice &amp; curry</b></span><span class="face right"><b>02</b></span><span class="face lid"></span>
+          </button>
+          <button class="box" style="--i:2" data-full="https://images.unsplash.com/photo-1712771531294-0a01b7a73691?w=1400&amp;q=75&amp;auto=format&amp;fit=crop" data-alt="A plate of yellow rice" data-name="Yellow rice plate" data-credit="litoon dev on Unsplash" aria-label="Open photo: Yellow rice plate">
+            <span class="face front"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1712771531294-0a01b7a73691?w=600&amp;h=400&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="400" alt="A plate of yellow rice"></span>
+            <span class="face back"></span><span class="face left"><b>Yellow rice</b></span><span class="face right"><b>03</b></span><span class="face lid"></span>
+          </button>
+          <button class="box" style="--i:3" data-full="https://images.unsplash.com/photo-1754394483922-4d3a10cc6187?w=1400&amp;q=75&amp;auto=format&amp;fit=crop" data-alt="Flaky paratha cooking on a hot griddle" data-name="Paratha off the griddle" data-credit="Mugabi Owen on Unsplash" aria-label="Open photo: Paratha off the griddle">
+            <span class="face front"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1754394483922-4d3a10cc6187?w=600&amp;h=400&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="400" alt="Flaky paratha cooking on a hot griddle"></span>
+            <span class="face back"></span><span class="face left"><b>Paratha</b></span><span class="face right"><b>04</b></span><span class="face lid"></span>
+          </button>
+          <button class="box" style="--i:4" data-full="https://images.unsplash.com/photo-1619714604882-db1396d4a718?w=1400&amp;q=75&amp;auto=format&amp;fit=crop" data-alt="Coconut roti served with green chillies" data-name="Coconut roti with chillies" data-credit="Nilantha Sanjeewa on Unsplash" aria-label="Open photo: Coconut roti with chillies">
+            <span class="face front"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1619714604882-db1396d4a718?w=600&amp;h=400&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="400" alt="Coconut roti served with green chillies"></span>
+            <span class="face back"></span><span class="face left"><b>Coconut roti</b></span><span class="face right"><b>05</b></span><span class="face lid"></span>
+          </button>
+          <button class="box" style="--i:5" data-full="https://images.unsplash.com/photo-1652862730779-c4f87896c7a7?w=1400&amp;q=75&amp;auto=format&amp;fit=crop" data-alt="A table spread with several boxed takeaway dishes" data-name="The full spread" data-credit="Ambitious Studio | Rick Barrett on Unsplash" aria-label="Open photo: The full spread">
+            <span class="face front"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1652862730779-c4f87896c7a7?w=600&amp;h=400&amp;q=70&amp;auto=format&amp;fit=crop" width="600" height="400" alt="A table spread with several boxed takeaway dishes"></span>
+            <span class="face back"></span><span class="face left"><b>Full spread</b></span><span class="face right"><b>06</b></span><span class="face lid"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-section" id="order" aria-labelledby="t-order">
+      <div class="order-copy">
+        <p class="eyebrow">Order request</p>
+        <h2 id="t-order">Build it on the phone.</h2>
+        <p>Pick dishes, say where and when, add your name. When you send it, WhatsApp or your email app opens with the order written out for you to check.</p>
+        <p class="small-note">Nothing is paid or confirmed on this page. This is a concept site, so your request goes to Compass Digital, who made it.</p>
+      </div>
+
+      <div class="phone">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="phone-status" aria-hidden="true"><span>22:20</span><span class="bars"><i></i><i></i><i></i></span></div>
+        <form class="app" id="order-form" novalidate>
+          <div class="app-head">
+            <span class="app-title">GHOSTLADLE</span>
+            <span class="app-count" aria-live="polite"><span data-count>0</span> in bag</span>
+          </div>
+
+          <div class="app-tabs" role="tablist" aria-label="Order steps">
+            <button type="button" role="tab" id="tab-0" aria-controls="screen-0" aria-selected="true">Menu</button>
+            <button type="button" role="tab" id="tab-1" aria-controls="screen-1" aria-selected="false" tabindex="-1">Drop-off</button>
+            <button type="button" role="tab" id="tab-2" aria-controls="screen-2" aria-selected="false" tabindex="-1">You</button>
+            <button type="button" role="tab" id="tab-3" aria-controls="screen-3" aria-selected="false" tabindex="-1">Send</button>
+          </div>
+
+          <div class="screens">
+            <div class="track">
+              <fieldset class="screen" id="screen-0" role="tabpanel" aria-labelledby="tab-0">
+                <legend>Sample menu</legend>
+                <ul class="dishes">
+                  <li data-dish="Chicken kottu"><span><b>Chicken kottu</b><small>Chopped roti, egg, vegetables</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less chicken kottu">−</button><output>0</output><button type="button" data-step="1" aria-label="One more chicken kottu">+</button></span></li>
+                  <li data-dish="Cheese kottu (veg)"><span><b>Cheese kottu</b><small>Vegetarian</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less cheese kottu">−</button><output>0</output><button type="button" data-step="1" aria-label="One more cheese kottu">+</button></span></li>
+                  <li data-dish="Rice and curry on a leaf"><span><b>Rice &amp; curry on a leaf</b><small>Rice with three curries</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less rice and curry">−</button><output>0</output><button type="button" data-step="1" aria-label="One more rice and curry">+</button></span></li>
+                  <li data-dish="Yellow rice plate"><span><b>Yellow rice plate</b><small>With a side curry</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less yellow rice plate">−</button><output>0</output><button type="button" data-step="1" aria-label="One more yellow rice plate">+</button></span></li>
+                  <li data-dish="Paratha and curry"><span><b>Paratha &amp; curry</b><small>Two paratha</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less paratha and curry">−</button><output>0</output><button type="button" data-step="1" aria-label="One more paratha and curry">+</button></span></li>
+                  <li data-dish="Coconut roti with lunu miris"><span><b>Coconut roti</b><small>With lunu miris</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less coconut roti">−</button><output>0</output><button type="button" data-step="1" aria-label="One more coconut roti">+</button></span></li>
+                  <li data-dish="Noodle box"><span><b>Noodle box</b><small>Stir-fried noodles</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less noodle box">−</button><output>0</output><button type="button" data-step="1" aria-label="One more noodle box">+</button></span></li>
+                  <li data-dish="Watalappan cup"><span><b>Watalappan cup</b><small>Dessert</small></span><span class="qty"><button type="button" data-step="-1" aria-label="One less watalappan cup">−</button><output>0</output><button type="button" data-step="1" aria-label="One more watalappan cup">+</button></span></li>
+                </ul>
+                <p class="app-hint">Sample dishes for this concept. No prices are shown.</p>
+                <button type="button" class="app-next" data-go="1">Next: drop-off</button>
+              </fieldset>
+
+              <fieldset class="screen" id="screen-1" role="tabpanel" aria-labelledby="tab-1">
+                <legend>Where and when</legend>
+                <label class="field"><span>Your area</span><input name="area" autocomplete="address-level3" placeholder="For example, Colombo 05"></label>
+                <label class="field"><span>Street address or landmark</span><input name="address" autocomplete="street-address"></label>
+                <div class="field">
+                  <span id="when-label">When</span>
+                  <div class="chips" role="radiogroup" aria-labelledby="when-label">
+                    <label><input type="radio" name="when" value="As soon as possible" checked><span>As soon as possible</span></label>
+                    <label><input type="radio" name="when" value="Later"><span>Later</span></label>
+                  </div>
+                </div>
+                <label class="field later-time"><span>Time you want it</span><input type="time" name="time"></label>
+                <button type="button" class="app-next" data-go="2">Next: your details</button>
+              </fieldset>
+
+              <fieldset class="screen" id="screen-2" role="tabpanel" aria-labelledby="tab-2">
+                <legend>Who is it for</legend>
+                <label class="field"><span>Name</span><input name="name" autocomplete="name" required></label>
+                <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+                <label class="field"><span>Note for the kitchen</span><textarea name="note" rows="3" placeholder="Less spicy, no onion, ring the bell twice"></textarea></label>
+                <button type="button" class="app-next" data-go="3">Next: review and send</button>
+              </fieldset>
+
+              <fieldset class="screen" id="screen-3" role="tabpanel" aria-labelledby="tab-3">
+                <legend>Review and send</legend>
+                <p class="app-error" data-error hidden></p>
+                <div class="bubble" data-preview>Pick at least one dish and add your name and phone to see your message here.</div>
+                <div class="send-row">
+                  <a class="btn btn-cyan" data-wa href="https://wa.me/94763651998" target="_blank" rel="noopener">Send on WhatsApp</a>
+                  <a class="btn btn-ghost" data-mail href="mailto:info@compassdigital.space">Send by email</a>
+                </div>
+                <p class="app-hint">Your app opens with the message filled in. Nothing is sent until you press send there, and nothing is paid here.</p>
+              </fieldset>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <nav class="sheet" aria-label="Order tracker">
+    <span class="sheet-handle" aria-hidden="true"></span>
+    <div class="sheet-head">
+      <span class="pulse" aria-hidden="true"></span>
+      <span class="sheet-status" data-status>Waiting for an order</span>
+      <span class="sheet-clock" data-clock>21:46</span>
+    </div>
+    <ol class="sheet-track">
+      <li><a href="#placed" data-seg="1"><span class="seg"></span><span class="seg-label">Placed</span></a></li>
+      <li><a href="#cooking" data-seg="2"><span class="seg"></span><span class="seg-label">Cooking</span></a></li>
+      <li><a href="#packed" data-seg="3"><span class="seg"></span><span class="seg-label">Packed</span></a></li>
+      <li><a href="#on-the-way" data-seg="4"><span class="seg"></span><span class="seg-label">On the way</span></a></li>
+      <li><a href="#delivered" data-seg="5"><span class="seg"></span><span class="seg-label">Delivered</span></a></li>
+    </ol>
+    <div class="sheet-foot">
+      <span class="sheet-elapsed"><span data-elapsed>0</span> min since order</span>
+      <button type="button" class="sheet-toggle" aria-expanded="false" aria-controls="sheet-more">More</button>
+    </div>
+    <div class="sheet-more" id="sheet-more" hidden>
+      <a href="#menu">Sample menu tower</a>
+      <a href="#order">Start an order request</a>
+      <a href="#contact">Contact Compass Digital</a>
+    </div>
+  </nav>
+
+  <footer class="foot" id="contact">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand">GHOSTLADLE</p>
+        <p>GHOSTLADLE is a concept website made by Compass Digital to show what we build for food businesses. The dishes, times and order story are samples, and the photos are stock photos credited below.</p>
+      </div>
+      <div>
+        <h2 class="foot-h">Compass Digital</h2>
+        <ul class="contact-list">
+          <li><a data-contact="whatsapp" href="https://wa.me/94763651998" target="_blank" rel="noopener">WhatsApp +94 76 365 1998</a></li>
+          <li><a data-contact="phone" href="tel:+94763651998">Call +94 76 365 1998</a></li>
+          <li><a data-contact="email" href="mailto:info@compassdigital.space">info@compassdigital.space</a></li>
+          <li>Colombo, Sri Lanka</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-h">Photo credits</h2>
+        <ul class="credits">
+          <li><a href="https://unsplash.com/photos/UL37FlWpyus">Phone with ordering app</a>, Rodrigo Rodrigues | WOLF Λ R T</li>
+          <li><a href="https://unsplash.com/photos/F9v4iq0RDZ0">Chef at the line</a>, Ahmet Safa Türkyılmaz</li>
+          <li><a href="https://unsplash.com/photos/sLj-ATkFsW4">Packing the bag</a>, Mel Chipfakacha</li>
+          <li><a href="https://unsplash.com/photos/clYlmCaQbzY">Rider at night</a>, Rowan Freeman</li>
+          <li><a href="https://unsplash.com/photos/Ym1qmOgxoyg">Delivery at the door</a>, JESHOOTS.COM</li>
+          <li><a href="https://unsplash.com/photos/xmibn7mzXV0">Noodle box</a> and <a href="https://unsplash.com/photos/TKU3gFrzd8g">boxed spread</a>, Ambitious Studio | Rick Barrett</li>
+          <li><a href="https://unsplash.com/photos/3gvwRZ_Omgw">Rice and curry on a leaf</a>, Zoshua Colah</li>
+          <li><a href="https://unsplash.com/photos/2NSGyW5P8JQ">Yellow rice</a>, litoon dev</li>
+          <li><a href="https://unsplash.com/photos/d2KrELzu9Qw">Paratha</a>, Mugabi Owen</li>
+          <li><a href="https://unsplash.com/photos/OE87GAgPG18">Coconut roti</a>, Nilantha Sanjeewa</li>
+        </ul>
+        <p class="small-note">All photos from Unsplash under the Unsplash License.</p>
+      </div>
+    </div>
+    <p class="foot-line">© Compass Digital. Concept showcase, not a real kitchen.</p>
+  </footer>
+
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <form method="dialog"><button class="viewer-close" aria-label="Close photo">×</button></form>
+    <img alt="" width="1400" height="933">
+    <p class="viewer-cap"><b id="viewer-title"></b> <span></span></p>
+  </dialog>
+
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" type="module"></script>
+</body>
+</html>

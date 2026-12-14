@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://compass-cloud-kitchen.vercel.app/sitemap.xml

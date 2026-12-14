@@ -1,0 +1,11 @@
+{
+  "name": "compass-cloud-kitchen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GHOSTLADLE, a cloud kitchen concept landing page by Compass Digital. Static site, no build step.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
