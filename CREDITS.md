@@ -8,8 +8,8 @@ Checked 2026-12-14. Photos are hotlinked from images.unsplash.com and used under
 | Where on the page | Photo | Photographer |
 |---|---|---|
 | Hero (static mode) and "On the way" | [Rider on a red scooter at night](https://unsplash.com/photos/clYlmCaQbzY) | Rowan Freeman |
-| "Order placed" | [Hand holding a phone with a food ordering app](https://unsplash.com/photos/UL37FlWpyus) | Rodrigo Rodrigues, WOLF Λ R T |
-| "Cooking" | [Chef at a commercial kitchen line](https://unsplash.com/photos/F9v4iq0RDZ0) | Ahmet Safa Türkyılmaz |
+| "Order placed" | [Hands tapping a phone in a dark room](https://unsplash.com/photos/pb_lF8VWaPU) | Gilles Lambert |
+| "Cooking" | [Ladle stirring fried rice in a hot wok](https://unsplash.com/photos/vnuAvsIE7sE) | Zoshua Colah |
 | "Packed" | [Paper takeaway bag, cropped to the closed bag so no brand shows](https://unsplash.com/photos/sLj-ATkFsW4) | Mel Chipfakacha |
 | "Delivered" | [Woman receiving a delivery at the door](https://unsplash.com/photos/Ym1qmOgxoyg) | JESHOOTS.COM |
 | Box tower 01 | [Noodles in a kraft box](https://unsplash.com/photos/xmibn7mzXV0) | Ambitious Studio, Rick Barrett |

@@ -96,7 +96,7 @@ html.static .portal img, html.no-js .portal img { height: 100%; object-fit: cove
 html.static .portal img, html.no-js .portal img { transform: none; }
 html.static .card, html.no-js .card { position: relative; left: auto; bottom: auto; opacity: 1; transform: none; margin: -60px auto 0 clamp(16px, 5vw, 72px); }
 html.static .hero .chapter-pin, html.no-js .hero .chapter-pin { min-height: 100svh; }
-html.static .hero .portal, html.no-js .hero .portal { position: absolute; inset: 0; opacity: .55; aspect-ratio: auto; max-height: none; }
+html.static .hero .portal, html.no-js .hero .portal { position: absolute; inset: 0; height: auto; opacity: .55; }
 html.static .hero-copy, html.no-js .hero-copy { position: relative; left: auto; bottom: auto; padding: 22vh clamp(18px, 6vw, 88px) 12vh; }
 html.static #city { display: none; }
 
